@@ -343,10 +343,7 @@
  },
  {
   "player": "Moise Kean",
-  "to": "Como 1907",
-  "loan": true,
-  "from": "ACF Fiorentina",
-  "until": "2027-06-30"
+  "to": "Como 1907"
  },
  {
   "player": "Anastasios Douvikas",
@@ -481,10 +478,7 @@
  },
  {
   "player": "Giorgio De Marzi",
-  "to": "Roma",
-  "loan": true,
-  "from": "Roma U20",
-  "until": "2027-06-30"
+  "to": "Roma"
  },
  {
   "player": "Evan Ndicka",
@@ -2485,10 +2479,7 @@
  },
  {
   "player": "Plamen Penev",
-  "to": "US Lecce",
-  "loan": true,
-  "from": "Lecce Primavera",
-  "until": "2027-06-30"
+  "to": "US Lecce"
  },
  {
   "player": "Tiago Gabriel",
@@ -2523,10 +2514,6 @@
  },
  {
   "player": "Corrie Ndaba",
-  "to": "US Lecce"
- },
- {
-  "player": "Vernon Addo",
   "to": "US Lecce"
  },
  {
@@ -3884,10 +3871,7 @@
  },
  {
   "player": "Honest Ahanor",
-  "to": "Crystal Palace",
-  "loan": true,
-  "from": "Atalanta",
-  "until": "2027-06-30"
+  "to": "Crystal Palace"
  },
  {
   "player": "Jaydee Canvot",
@@ -3903,10 +3887,7 @@
  },
  {
   "player": "Axel Disasi",
-  "to": "Crystal Palace",
-  "loan": true,
-  "from": "Chelsea",
-  "until": "2027-06-30"
+  "to": "Crystal Palace"
  },
  {
   "player": "Takehiro Tomiyasu",
@@ -3953,6 +3934,10 @@
   "to": "Crystal Palace"
  },
  {
+  "player": "Joseph Gibbard",
+  "to": "Crystal Palace"
+ },
+ {
   "player": "Yéremy Pino",
   "to": "Crystal Palace"
  },
@@ -3966,10 +3951,7 @@
  },
  {
   "player": "Darío Osorio",
-  "to": "Crystal Palace",
-  "loan": true,
-  "from": "FC Midtjylland",
-  "until": "2027-06-30"
+  "to": "Crystal Palace"
  },
  {
   "player": "Evann Guessand",
@@ -7202,10 +7184,6 @@
   "to": "Bayern Munich"
  },
  {
-  "player": "Tim Binder",
-  "to": "Bayern Munich"
- },
- {
   "player": "Serge Gnabry",
   "to": "Bayern Munich"
  },
@@ -8404,11 +8382,11 @@
   "to": "Hamburger SV"
  },
  {
-  "player": "Jason Bissi-Mouelle",
+  "player": "Mario Vuskovic",
   "to": "Hamburger SV"
  },
  {
-  "player": "Mario Vuskovic",
+  "player": "Jason Bissi-Mouelle",
   "to": "Hamburger SV"
  },
  {
@@ -9727,15 +9705,15 @@
   "to": "Stade Rennais"
  },
  {
+  "player": "Valentin Rongier",
+  "to": "Stade Rennais"
+ },
+ {
   "player": "Mahdi Camara",
   "to": "Stade Rennais"
  },
  {
   "player": "Djaoui Cissé",
-  "to": "Stade Rennais"
- },
- {
-  "player": "Valentin Rongier",
   "to": "Stade Rennais"
  },
  {
@@ -9992,7 +9970,7 @@
   "to": "RC Lens"
  },
  {
-  "player": "Michal Skoras",
+  "player": "Michał Skóraś",
   "to": "RC Lens"
  },
  {
@@ -10094,15 +10072,15 @@
   "to": "Paris"
  },
  {
+  "player": "Luca Koleosho",
+  "to": "Paris"
+ },
+ {
   "player": "Moses Simon",
   "to": "Paris"
  },
  {
   "player": "Ilan Kebbal",
-  "to": "Paris"
- },
- {
-  "player": "Luca Koleosho",
   "to": "Paris"
  },
  {
@@ -10186,11 +10164,11 @@
   "to": "Olympique Marseille"
  },
  {
-  "player": "Himad Abdelli",
+  "player": "Angel Gomes",
   "to": "Olympique Marseille"
  },
  {
-  "player": "Angel Gomes",
+  "player": "Himad Abdelli",
   "to": "Olympique Marseille"
  },
  {
@@ -11010,6 +10988,13 @@
   "to": "Le Havre"
  },
  {
+  "player": "Sota Nakamura",
+  "to": "Le Havre",
+  "loan": true,
+  "from": "Sanfrecce Hiroshima",
+  "until": "2027-06-30"
+ },
+ {
   "player": "Kaito Mizuta",
   "to": "Le Havre"
  },
@@ -11033,13 +11018,6 @@
   "to": "Le Havre",
   "loan": true,
   "from": "West Bromwich Albion",
-  "until": "2027-06-30"
- },
- {
-  "player": "Sota Nakamura",
-  "to": "Le Havre",
-  "loan": true,
-  "from": "Sanfrecce Hiroshima",
   "until": "2027-06-30"
  },
  {
