@@ -188,7 +188,7 @@
   "to": "Juventus"
  },
  {
-  "player": "Kerim Alajbegovic",
+  "player": "Kerim Alajbegović",
   "to": "Juventus"
  },
  {
@@ -818,7 +818,7 @@
   "to": "ACF Fiorentina"
  },
  {
-  "player": "Marin Pongracic",
+  "player": "Marin Pongračić",
   "to": "ACF Fiorentina"
  },
  {
@@ -1210,7 +1210,7 @@
   "to": "US Sassuolo"
  },
  {
-  "player": "Duje Caleta-Car",
+  "player": "Duje Ćaleta-Car",
   "to": "US Sassuolo"
  },
  {
@@ -2327,7 +2327,7 @@
   "to": "AC Monza"
  },
  {
-  "player": "Jan Ziolkowski",
+  "player": "Jan Ziółkowski",
   "to": "AC Monza",
   "loan": true,
   "from": "Roma",
@@ -2984,6 +2984,10 @@
   "to": "Liverpool"
  },
  {
+  "player": "Dominik Szoboszlai",
+  "to": "Liverpool"
+ },
+ {
   "player": "Alexis Mac Allister",
   "to": "Liverpool"
  },
@@ -2993,10 +2997,6 @@
  },
  {
   "player": "James McConnell",
-  "to": "Liverpool"
- },
- {
-  "player": "Dominik Szoboszlai",
   "to": "Liverpool"
  },
  {
@@ -3113,10 +3113,7 @@
  },
  {
   "player": "Tyler Fletcher",
-  "to": "Manchester Utd",
-  "loan": true,
-  "from": "Manchester United U21",
-  "until": "2027-06-30"
+  "to": "Manchester Utd"
  },
  {
   "player": "Bruno Fernandes",
@@ -3242,6 +3239,10 @@
   "to": "Tottenham"
  },
  {
+  "player": "Luca Williams-Barnett",
+  "to": "Tottenham"
+ },
+ {
   "player": "Sávio",
   "to": "Tottenham"
  },
@@ -3320,7 +3321,7 @@
   "to": "Newcastle"
  },
  {
-  "player": "Amar Dedic",
+  "player": "Amar Dedić",
   "to": "Newcastle"
  },
  {
@@ -3412,7 +3413,7 @@
   "to": "Brighton & Hove Albion"
  },
  {
-  "player": "Ferdi Kadıoğlu",
+  "player": "Ferdi Kadioglu",
   "to": "Brighton & Hove Albion"
  },
  {
@@ -3815,11 +3816,11 @@
   "to": "AFC Bournemouth"
  },
  {
-  "player": "Marcus Tavernier",
+  "player": "Justin Kluivert",
   "to": "AFC Bournemouth"
  },
  {
-  "player": "Justin Kluivert",
+  "player": "Marcus Tavernier",
   "to": "AFC Bournemouth"
  },
  {
@@ -3934,10 +3935,6 @@
   "to": "Crystal Palace"
  },
  {
-  "player": "Joseph Gibbard",
-  "to": "Crystal Palace"
- },
- {
   "player": "Yéremy Pino",
   "to": "Crystal Palace"
  },
@@ -3971,6 +3968,10 @@
  },
  {
   "player": "Eddie Nketiah",
+  "to": "Crystal Palace"
+ },
+ {
+  "player": "David Angibeaud",
   "to": "Crystal Palace"
  },
  {
@@ -4931,10 +4932,6 @@
   "to": "Real Madrid"
  },
  {
-  "player": "Jorge Cestero",
-  "to": "Real Madrid"
- },
- {
   "player": "Jude Bellingham",
   "to": "Real Madrid"
  },
@@ -5350,7 +5347,7 @@
   "to": "Real Sociedad"
  },
  {
-  "player": "Luka Sucic",
+  "player": "Luka Sučić",
   "to": "Real Sociedad"
  },
  {
@@ -5944,7 +5941,7 @@
   "to": "RCD Espanyol Barcelona"
  },
  {
-  "player": "Vanja Drkusic",
+  "player": "Vanja Drkušić",
   "to": "RCD Espanyol Barcelona",
   "loan": true,
   "from": "Zenit St. Petersburg",
@@ -7184,6 +7181,10 @@
   "to": "Bayern Munich"
  },
  {
+  "player": "Tim Binder",
+  "to": "Bayern Munich"
+ },
+ {
   "player": "Serge Gnabry",
   "to": "Bayern Munich"
  },
@@ -7478,19 +7479,19 @@
   "to": "RB Leipzig"
  },
  {
+  "player": "Neil El Aynaoui",
+  "to": "RB Leipzig",
+  "loan": true,
+  "from": "Roma",
+  "until": "2027-06-30"
+ },
+ {
   "player": "Nicolas Seiwald",
   "to": "RB Leipzig"
  },
  {
   "player": "Benno Kaltefleiter",
   "to": "RB Leipzig"
- },
- {
-  "player": "Neil El Aynaoui",
-  "to": "RB Leipzig",
-  "loan": true,
-  "from": "Roma",
-  "until": "2027-06-30"
  },
  {
   "player": "Ezechiel Banzuzi",
@@ -8017,10 +8018,7 @@
  },
  {
   "player": "Juma Bah",
-  "to": "FC Augsburg",
-  "loan": true,
-  "from": "Manchester City",
-  "until": "2027-06-30"
+  "to": "FC Augsburg"
  },
  {
   "player": "Calvin Brackelmann",
@@ -8067,6 +8065,10 @@
   "to": "FC Augsburg"
  },
  {
+  "player": "Loris Husic",
+  "to": "FC Augsburg"
+ },
+ {
   "player": "Robin Fellhauer",
   "to": "FC Augsburg"
  },
@@ -8084,10 +8086,7 @@
  },
  {
   "player": "Arijon Ibrahimovic",
-  "to": "FC Augsburg",
-  "loan": true,
-  "from": "Bayern Munich",
-  "until": "2027-06-30"
+  "to": "FC Augsburg"
  },
  {
   "player": "Faik Sakar",
@@ -8103,10 +8102,7 @@
  },
  {
   "player": "Michael Gregoritsch",
-  "to": "FC Augsburg",
-  "loan": true,
-  "from": "Bröndby IF",
-  "until": "2027-06-30"
+  "to": "FC Augsburg"
  },
  {
   "player": "Steve Mounié",
@@ -8823,7 +8819,7 @@
   "to": "1.FC Union Berlin"
  },
  {
-  "player": "Marin Ljubicic",
+  "player": "Marin Ljubičić",
   "to": "1.FC Union Berlin"
  },
  {
@@ -8905,10 +8901,6 @@
   "to": "FC Schalke 04"
  },
  {
-  "player": "Finn Porath",
-  "to": "FC Schalke 04"
- },
- {
   "player": "Janik Bachmann",
   "to": "FC Schalke 04"
  },
@@ -8922,6 +8914,10 @@
  },
  {
   "player": "Kenan Karaman",
+  "to": "FC Schalke 04"
+ },
+ {
+  "player": "Finn Porath",
   "to": "FC Schalke 04"
  },
  {
@@ -8940,7 +8936,7 @@
   "to": "FC Schalke 04"
  },
  {
-  "player": "Edin Dzeko",
+  "player": "Edin Džeko",
   "to": "FC Schalke 04"
  },
  {
@@ -10472,7 +10468,7 @@
   "to": "FC Lorient"
  },
  {
-  "player": "Srdjan Kuzmic",
+  "player": "Srđan Kuzmić",
   "to": "FC Lorient"
  },
  {
@@ -10605,10 +10601,6 @@
  },
  {
   "player": "Sékou Fofana",
-  "to": "AJ Auxerre"
- },
- {
-  "player": "Ackah-Tidiane Zoukrou",
   "to": "AJ Auxerre"
  },
  {
@@ -10775,6 +10767,10 @@
   "loan": true,
   "from": "LOSC Lille",
   "until": "2027-06-30"
+ },
+ {
+  "player": "Ibrahim Yayiya Kanté",
+  "to": "Stade Brestois 29"
  },
  {
   "player": "Djylian N'Guessan",
